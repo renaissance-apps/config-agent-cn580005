@@ -5,10 +5,10 @@ metadata:
   name: config-agent-cn580005
   description: "Go sample service · CN580005 · team platform"
   annotations:
-    github.com/project-slug: devopssimplify/config-agent-cn580005
+    github.com/project-slug: renaissance-apps/config-agent-cn580005
     backstage.io/kubernetes-id: config-agent-cn580005
     backstage.io/kubernetes-namespace: cn580005
-    backstage.io/source-location: url:https://github.com/devopssimplify/config-agent-cn580005
+    backstage.io/source-location: url:https://github.com/renaissance-apps/config-agent-cn580005
   tags:
     - go
     - idp-managed
@@ -16,7 +16,7 @@ metadata:
     - network-code-cn580005
   links:
     - title: CI pipeline
-      url: https://github.com/devopssimplify/config-agent-cn580005/actions/workflows/renaissance-ci.yml
+      url: https://github.com/renaissance-apps/config-agent-cn580005/actions/workflows/renaissance-ci.yml
       icon: github
 spec:
   type: service

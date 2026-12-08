@@ -7,7 +7,7 @@ metadata:
   annotations:
     github.com/project-slug: renaissance-apps/config-agent-cn580005
     backstage.io/kubernetes-id: config-agent-cn580005
-    backstage.io/kubernetes-namespace: cn580005
+    backstage.io/kubernetes-namespace: adm-101
     backstage.io/source-location: url:https://github.com/renaissance-apps/config-agent-cn580005
   tags:
     - go
